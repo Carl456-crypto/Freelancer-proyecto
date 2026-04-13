@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freelancer - Carlos Camacho</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Carlos Armando Camacho Lampon</h1>
+</header>
+
+<nav>
+    <a href="nosotros.html">Inicio</a>
+    <a href="SobreMi.html">Sobre mi</a>
+    <a href="Clientes.html">Clientes</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+
+<section>
+    <img src="nevado.jpg" alt="Imagen de la página web">
+    <h2>Especialista en comunicaciones y electronica</h2>
+    <p>Ciudad de Mexico - Mexico</p>
+</section>
+
+<main>
+
+    <h2>Mis servicios</h2>
+
+    <section class="servicios">
+
+        <div class="servicio">
+            <h3>Analista de datos</h3>
+            <p>
+                Proin luctus, eros ac cursus condimentum, ante eros fermentum tellus,
+                quis aliquam elit felis ac neque. Nunc posuere ex libero, venenatis
+                pulvinar odio cursus sed.
+            </p>
+        </div>
+
+        <div class="servicio">
+            <h3>Desarrollador de software</h3>
+            <p>
+                Sed mauris arcu, efficitur sit amet massa non, mattis vestibulum lorem.
+                Vivamus semper ultrices mauris quis tincidunt. Nunc in felis est.
+            </p>
+        </div>
+
+        <div class="servicio">
+            <h3>Profesional en circuitos electricos</h3>
+            <p>
+                Nunc eu elementum libero. Sed tristique felis vel odio ornare,
+                non fringilla quam aliquam. Quisque pellentesque sapien sit amet nisl accumsan.
+            </p>
+        </div>
+
+    </section>
+
+    <section>
+
+        <h2>Contacto</h2>
+
+        <form action="#" method="post">
+
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="correo">Correo electronico:</label>
+            <input type="email" id="correo" name="correo" required>
+
+            <label for="telefono">Telefono:</label>
+            <input type="tel" id="telefono" name="telefono">
+
+            <label for="servicio">Servicio de interes:</label>
+            <select id="servicio" name="servicio">
+                <option value="analisis">Analista de datos</option>
+                <option value="software">Desarrollador de software</option>
+                <option value="circuitos">Circuitos electricos</option>
+            </select>
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+
+            <button type="submit">Enviar</button>
+
+        </form>
+
+    </section>
+
+</main>
+
+<footer>
+    Todos los derechos reservados Carlos Camacho
+</footer>
+
+</body>
+</html>
